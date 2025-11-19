@@ -1,3 +1,5 @@
+# my first comment
+
 WITH user_activity AS (
     SELECT DISTINCT
         ud.user_id,
